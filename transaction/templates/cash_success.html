@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Payment Successful</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f7fa;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .card {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .success {
+            font-size: 22px;
+            color: #4CAF50;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            margin-top: 20px;
+            padding: 12px 20px;
+            background: #0070ba;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+        }
+
+        .btn:hover {
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <div class="success">✅ Order Placed</div>
+    <p>{{ message }}</p>
+
+    <a href="{% url 'buy' %}" class="btn">Back to Menu</a>
+</div>
+
+</body>
+</html>
